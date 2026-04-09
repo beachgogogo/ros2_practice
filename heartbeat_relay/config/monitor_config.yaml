@@ -1,0 +1,4 @@
+patient2_monitor:
+  ros__parameters:
+    re_mode: 1
+    patient_id: 2
